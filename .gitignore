@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+分发给别人/
+fish3d-发给别人.zip
+fish3d-*-源码.zip
