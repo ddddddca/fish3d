@@ -5,7 +5,19 @@
 
 底层用 pygame 开窗口 + OpenGL 画图形，所以只要显卡正常就能跑。
 
+![素材演示](examples/素材截图.png)
+
+同一个画面里有：贴图草地、贴图木箱、笑脸方块、从 `.obj` 读进来的小房子、蓝色球。
+
 ## 安装
+
+从 GitHub 装：
+
+```bash
+pip install git+https://github.com/ddddddca/fish3d.git
+```
+
+或者下载源码，在文件夹里：
 
 ```bash
 pip install .
